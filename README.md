@@ -14,7 +14,6 @@ Same app, same traffic (~50 requests/second for 15 seconds), one deploy:
 | Rolling: two copies behind `lb.js`, restart one at a time | [your number] (0) |
 
 Run it yourself:
-- **Visual demo:** `node visual-demo.js`, open http://localhost:4000 and press **Deploy**. Both setups restart at the same moment, and every request shows up as a square.
 - **Terminal demo:** `bash demo.sh`
 
 ## Use it in your own project
@@ -62,4 +61,3 @@ This is a small, readable tool, not a replacement for nginx or a cloud load bala
 | `app.js` | A stand-in app that takes 3 seconds to start, like a real one |
 | `loadtest.js` | Sends ~50 requests/second and counts failures |
 | `demo.sh` | Runs both experiments in the terminal |
-| `visual-demo.js` | Runs both side by side in your browser |
